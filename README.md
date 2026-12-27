@@ -6,7 +6,7 @@
 
 > 'Fake Plastic Trees' by Radiohead — three months of last buses home, left earcup held on with tape, replaying for his voice cracking on 'it wears me out.'
 
-One line naming the song kept on repeat in headphones the longest, and the moment that keeps the replay button pressed.
+One line naming the song kept on repeat in headphones the longest, and the moment that keeps the replay button pressed. The taped left earcup is the tell: the headphones were falling apart long before the song wore out, and the replay survived both.
 
 ## Run
 
